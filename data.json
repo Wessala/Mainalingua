@@ -1411,6 +1411,76 @@
       "image": "image/Invierno/Los_patines.png"
     }
   ],
+  "Juguetes": [
+    {
+      "word": "El caballito mecedor",
+      "image": "image/Juguetes/El_caballito_mecedor.png"
+    },
+    {
+      "word": "El globo",
+      "image": "image/Juguetes/El_globo.png"
+    },
+    {
+      "word": "El oso de peluche",
+      "image": "image/Juguetes/El_oso_de_peluche.png"
+    },
+    {
+      "word": "El papalote",
+      "image": "image/Juguetes/El_papalote.png"
+    },
+    {
+      "word": "El pato de goma",
+      "image": "image/Juguetes/El_pato_de_goma.png"
+    },
+    {
+      "word": "El rompecabezas",
+      "image": "image/Juguetes/El_rompecabezas.png"
+    },
+    {
+      "word": "El tren",
+      "image": "image/Juguetes/El_tren.png"
+    },
+    {
+      "word": "El videojuego",
+      "image": "image/Juguetes/El_videojuego.png"
+    },
+    {
+      "word": "El yoyo",
+      "image": "image/Juguetes/El_yoyo.png"
+    },
+    {
+      "word": "Juego de mesa",
+      "image": "image/Juguetes/Juego_de_mesa.png"
+    },
+    {
+      "word": "La cuerda",
+      "image": "image/Juguetes/La_cuerda.png"
+    },
+    {
+      "word": "La muñeca",
+      "image": "image/Juguetes/La_muñeca.png"
+    },
+    {
+      "word": "La pelota",
+      "image": "image/Juguetes/La_pelota.png"
+    },
+    {
+      "word": "Las canicas",
+      "image": "image/Juguetes/Las_canicas.png"
+    },
+    {
+      "word": "Los bloques de construcción",
+      "image": "image/Juguetes/Los_bloques_de_construcción.png"
+    },
+    {
+      "word": "Los crayones",
+      "image": "image/Juguetes/Los_crayones.png"
+    },
+    {
+      "word": "Pinturas",
+      "image": "image/Juguetes/Pinturas.png"
+    }
+  ],
   "Las_formas": [
     {
       "word": "El cilindro",
@@ -1847,6 +1917,118 @@
       "image": "image/Paisajes/Las_montanas.png"
     }
   ],
+  "Postres": [
+    {
+      "word": "El bizcocho",
+      "image": "image/Postres/El_bizcocho.png"
+    },
+    {
+      "word": "El chocolate",
+      "image": "image/Postres/El_chocolate.png"
+    },
+    {
+      "word": "El helado",
+      "image": "image/Postres/El_helado.png"
+    },
+    {
+      "word": "El pastel",
+      "image": "image/Postres/El_pastel.png"
+    },
+    {
+      "word": "El pudín",
+      "image": "image/Postres/El_pudín.png"
+    },
+    {
+      "word": "La tarta",
+      "image": "image/Postres/La_tarta.png"
+    },
+    {
+      "word": "Las donas",
+      "image": "image/Postres/Las_donas.png"
+    },
+    {
+      "word": "Las galletas",
+      "image": "image/Postres/Las_galletas.png"
+    },
+    {
+      "word": "Las magdalenas",
+      "image": "image/Postres/Las_magdalenas.png"
+    },
+    {
+      "word": "Los caramelos",
+      "image": "image/Postres/Los_caramelos.png"
+    },
+    {
+      "word": "Los macarrones",
+      "image": "image/Postres/Los_macarrones.png"
+    },
+    {
+      "word": "Los pastelitos",
+      "image": "image/Postres/Los_pastelitos.png"
+    }
+  ],
+  "Primavera": [
+    {
+      "word": "El arcoíris",
+      "image": "image/Primavera/El_arcoíris.png"
+    },
+    {
+      "word": "El impermeable",
+      "image": "image/Primavera/El_impermeable.png"
+    },
+    {
+      "word": "El nido",
+      "image": "image/Primavera/El_nido.png"
+    },
+    {
+      "word": "El paraguas",
+      "image": "image/Primavera/El_paraguas.png"
+    },
+    {
+      "word": "El pasto",
+      "image": "image/Primavera/El_pasto.png"
+    },
+    {
+      "word": "El pájaro",
+      "image": "image/Primavera/El_pájaro.png"
+    },
+    {
+      "word": "La lluvia",
+      "image": "image/Primavera/La_lluvia.png"
+    },
+    {
+      "word": "La nieve derritiéndose",
+      "image": "image/Primavera/La_nieve_derritiéndose.png"
+    },
+    {
+      "word": "Las abejas",
+      "image": "image/Primavera/Las_abejas.png"
+    },
+    {
+      "word": "Las botas de lluvia",
+      "image": "image/Primavera/Las_botas_de_lluvia.png"
+    },
+    {
+      "word": "Las flores",
+      "image": "image/Primavera/Las_flores.png"
+    },
+    {
+      "word": "Los capullos",
+      "image": "image/Primavera/Los_capullos.png"
+    },
+    {
+      "word": "Los charcos",
+      "image": "image/Primavera/Los_charcos.png"
+    },
+    {
+      "word": "Los pollitos",
+      "image": "image/Primavera/Los_pollitos.png"
+    },
+    {
+      "word": "Los tulipanes",
+      "image": "image/Primavera/Los_tulipanes.png"
+    }
+  ],
   "Profesiones": [
     {
       "word": "El arquitecto",
@@ -2019,6 +2201,88 @@
     {
       "word": "Venus",
       "image": "image/Universo_espacial/Venus.png"
+    }
+  ],
+  "Vegetales_verduras": [
+    {
+      "word": "El aguacate",
+      "image": "image/Vegetales_verduras/El_aguacate.png"
+    },
+    {
+      "word": "El ajo",
+      "image": "image/Vegetales_verduras/El_ajo.png"
+    },
+    {
+      "word": "El apio",
+      "image": "image/Vegetales_verduras/El_apio.png"
+    },
+    {
+      "word": "El brócoli",
+      "image": "image/Vegetales_verduras/El_brócoli.png"
+    },
+    {
+      "word": "El calabacín",
+      "image": "image/Vegetales_verduras/El_calabacín.png"
+    },
+    {
+      "word": "El maíz",
+      "image": "image/Vegetales_verduras/El_maíz.png"
+    },
+    {
+      "word": "El nabo",
+      "image": "image/Vegetales_verduras/El_nabo.png"
+    },
+    {
+      "word": "El pepino",
+      "image": "image/Vegetales_verduras/El_pepino.png"
+    },
+    {
+      "word": "El pimiento",
+      "image": "image/Vegetales_verduras/El_pimiento.png"
+    },
+    {
+      "word": "El repollo",
+      "image": "image/Vegetales_verduras/El_repollo.png"
+    },
+    {
+      "word": "El tomate",
+      "image": "image/Vegetales_verduras/El_tomate.png"
+    },
+    {
+      "word": "La berenjena",
+      "image": "image/Vegetales_verduras/La_berenjena.png"
+    },
+    {
+      "word": "La cebolla",
+      "image": "image/Vegetales_verduras/La_cebolla.png"
+    },
+    {
+      "word": "La lechuga",
+      "image": "image/Vegetales_verduras/La_lechuga.png"
+    },
+    {
+      "word": "La zanahoria",
+      "image": "image/Vegetales_verduras/La_zanahoria.png"
+    },
+    {
+      "word": "Las espinacas",
+      "image": "image/Vegetales_verduras/Las_espinacas.png"
+    },
+    {
+      "word": "Las habichuelas",
+      "image": "image/Vegetales_verduras/Las_habichuelas.png"
+    },
+    {
+      "word": "Las papas",
+      "image": "image/Vegetales_verduras/Las_papas.png"
+    },
+    {
+      "word": "Los champiñones",
+      "image": "image/Vegetales_verduras/Los_champiñones.png"
+    },
+    {
+      "word": "Los espárragos",
+      "image": "image/Vegetales_verduras/Los_espárragos.png"
     }
   ]
 }
