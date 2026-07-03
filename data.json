@@ -2191,6 +2191,56 @@
       "image": "image/Sentimientos/Tímida.png"
     }
   ],
+  "Transporte": [
+    {
+      "word": "Caminar",
+      "image": "image/Transporte/Caminar.png"
+    },
+    {
+      "word": "El autobús escolar",
+      "image": "image/Transporte/El_autobús_escolar.png"
+    },
+    {
+      "word": "El avión",
+      "image": "image/Transporte/El_avión.png"
+    },
+    {
+      "word": "El barco",
+      "image": "image/Transporte/El_barco.png"
+    },
+    {
+      "word": "El carro",
+      "image": "image/Transporte/El_carro.png"
+    },
+    {
+      "word": "El globo aerostático",
+      "image": "image/Transporte/El_globo_aerostático.png"
+    },
+    {
+      "word": "El helicóptero",
+      "image": "image/Transporte/El_helicóptero.png"
+    },
+    {
+      "word": "El ovni",
+      "image": "image/Transporte/El_ovni.png"
+    },
+    {
+      "word": "El taxi",
+      "image": "image/Transporte/El_taxi.png"
+    },
+    {
+      "word": "El tren",
+      "image": "image/Transporte/El_tren.png"
+    },
+    {
+      "word": "La bicicleta",
+      "image": "image/Transporte/La_bicicleta.png"
+    },
+    {
+      "word": "La motocicleta",
+      "image": "image/Transporte/La_motocicleta.png"
+    }
+  ],
   "Universo_espacial": [
     {
       "word": "El asteroide",
