@@ -2267,6 +2267,60 @@
       "image": "image/Sustantivos_contables/Los_libros.png"
     }
   ],
+  "Sustantivos_no_contables": [
+    {
+      "word": "El cucharón",
+      "image": "image/Sustantivos_no_contables/El_cucharón.png"
+    },
+    {
+      "word": "El cuchillo",
+      "image": "image/Sustantivos_no_contables/El_cuchillo.png"
+    },
+    {
+      "word": "El cuchillo del cocinero",
+      "image": "image/Sustantivos_no_contables/El_cuchillo_del_cocinero.png"
+    },
+    {
+      "word": "El plato",
+      "image": "image/Sustantivos_no_contables/El_plato.png"
+    },
+    {
+      "word": "El tazón",
+      "image": "image/Sustantivos_no_contables/El_tazón.png"
+    },
+    {
+      "word": "El tenedor",
+      "image": "image/Sustantivos_no_contables/El_tenedor.png"
+    },
+    {
+      "word": "El vaso",
+      "image": "image/Sustantivos_no_contables/El_vaso.png"
+    },
+    {
+      "word": "La cuchara",
+      "image": "image/Sustantivos_no_contables/La_cuchara.png"
+    },
+    {
+      "word": "La espátula",
+      "image": "image/Sustantivos_no_contables/La_espátula.png"
+    },
+    {
+      "word": "La olla",
+      "image": "image/Sustantivos_no_contables/La_olla.png"
+    },
+    {
+      "word": "La sartén",
+      "image": "image/Sustantivos_no_contables/La_sartén.png"
+    },
+    {
+      "word": "La tabla de cortar",
+      "image": "image/Sustantivos_no_contables/La_tabla_de_cortar.png"
+    },
+    {
+      "word": "La taza",
+      "image": "image/Sustantivos_no_contables/La_taza.png"
+    }
+  ],
   "Transporte": [
     {
       "word": "Caminar",
@@ -2377,6 +2431,66 @@
     {
       "word": "Venus",
       "image": "image/Universo_espacial/Venus.png"
+    }
+  ],
+  "Utensilios_de_cocina": [
+    {
+      "word": "El cucharón",
+      "image": "image/Utensilios_de_cocina/El_cucharón.png"
+    }
+  ],
+  "Utensilios_de_jardín": [
+    {
+      "word": "El cucharón",
+      "image": "image/Utensilios_de_jardín/El_cucharón.png"
+    },
+    {
+      "word": "El cuchillo",
+      "image": "image/Utensilios_de_jardín/El_cuchillo.png"
+    },
+    {
+      "word": "El cuchillo del cocinero",
+      "image": "image/Utensilios_de_jardín/El_cuchillo_del_cocinero.png"
+    },
+    {
+      "word": "El plato",
+      "image": "image/Utensilios_de_jardín/El_plato.png"
+    },
+    {
+      "word": "El tazón",
+      "image": "image/Utensilios_de_jardín/El_tazón.png"
+    },
+    {
+      "word": "El tenedor",
+      "image": "image/Utensilios_de_jardín/El_tenedor.png"
+    },
+    {
+      "word": "El vaso",
+      "image": "image/Utensilios_de_jardín/El_vaso.png"
+    },
+    {
+      "word": "La cuchara",
+      "image": "image/Utensilios_de_jardín/La_cuchara.png"
+    },
+    {
+      "word": "La espátula",
+      "image": "image/Utensilios_de_jardín/La_espátula.png"
+    },
+    {
+      "word": "La olla",
+      "image": "image/Utensilios_de_jardín/La_olla.png"
+    },
+    {
+      "word": "La sartén",
+      "image": "image/Utensilios_de_jardín/La_sartén.png"
+    },
+    {
+      "word": "La tabla de cortar",
+      "image": "image/Utensilios_de_jardín/La_tabla_de_cortar.png"
+    },
+    {
+      "word": "La taza",
+      "image": "image/Utensilios_de_jardín/La_taza.png"
     }
   ],
   "Vegetales_verduras": [
