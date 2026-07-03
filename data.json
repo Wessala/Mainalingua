@@ -2141,6 +2141,40 @@
       "image": "image/Sabores/Ácido.png"
     }
   ],
+  "Saludos": [
+    {
+      "word": "Adiós",
+      "image": "image/Saludos/Adiós.png"
+    },
+    {
+      "word": "Apretón de manos",
+      "image": "image/Saludos/Apretón_de_manos.png"
+    },
+    {
+      "word": "Buenas noches",
+      "image": "image/Saludos/Buenas_noches.png"
+    },
+    {
+      "word": "Buenas tardes",
+      "image": "image/Saludos/Buenas_tardes.png"
+    },
+    {
+      "word": "Buenos días",
+      "image": "image/Saludos/Buenos_días.png"
+    },
+    {
+      "word": "Encantado de conocerte",
+      "image": "image/Saludos/Encantado_de_conocerte.png"
+    },
+    {
+      "word": "Hasta luego",
+      "image": "image/Saludos/Hasta_luego.png"
+    },
+    {
+      "word": "Hola",
+      "image": "image/Saludos/Hola.png"
+    }
+  ],
   "Sentimientos": [
     {
       "word": "Aburrido",
