@@ -45,6 +45,68 @@
       "image": "image/Adjetivos/Tranquilo.png"
     }
   ],
+  "Amor": [
+    {
+      "word": "Cupido",
+      "image": "image/Amor/Cupido.png"
+    },
+    {
+      "word": "El anillo",
+      "image": "image/Amor/El_anillo.png"
+    },
+    {
+      "word": "El beso",
+      "image": "image/Amor/El_beso.png"
+    },
+    {
+      "word": "El candado",
+      "image": "image/Amor/El_candado.png"
+    },
+    {
+      "word": "El chocolate",
+      "image": "image/Amor/El_chocolate.png"
+    },
+    {
+      "word": "El oso de peluche",
+      "image": "image/Amor/El_oso_de_peluche.png"
+    },
+    {
+      "word": "El poema",
+      "image": "image/Amor/El_poema.png"
+    },
+    {
+      "word": "El regalo",
+      "image": "image/Amor/El_regalo.png"
+    },
+    {
+      "word": "La caja de bombones",
+      "image": "image/Amor/La_caja_de_bombones.png"
+    },
+    {
+      "word": "La carta de amor",
+      "image": "image/Amor/La_carta_de_amor.png"
+    },
+    {
+      "word": "La cena romántica",
+      "image": "image/Amor/La_cena_romántica.png"
+    },
+    {
+      "word": "La llave",
+      "image": "image/Amor/La_llave.png"
+    },
+    {
+      "word": "La rosa",
+      "image": "image/Amor/La_rosa.png"
+    },
+    {
+      "word": "La vela",
+      "image": "image/Amor/La_vela.png"
+    },
+    {
+      "word": "Los enamorados",
+      "image": "image/Amor/Los_enamorados.png"
+    }
+  ],
   "Animales_de_compañía": [
     {
       "word": "El conejo",
@@ -737,6 +799,76 @@
     {
       "word": "Viejo",
       "image": "image/Descripciones_físicas/Viejo.png"
+    }
+  ],
+  "Dormitorio_habitación": [
+    {
+      "word": "El armario",
+      "image": "image/Dormitorio_habitación/El_armario.png"
+    },
+    {
+      "word": "El camisón",
+      "image": "image/Dormitorio_habitación/El_camisón.png"
+    },
+    {
+      "word": "El colchón",
+      "image": "image/Dormitorio_habitación/El_colchón.png"
+    },
+    {
+      "word": "El despertador",
+      "image": "image/Dormitorio_habitación/El_despertador.png"
+    },
+    {
+      "word": "El edredón de plumas",
+      "image": "image/Dormitorio_habitación/El_edredón_de_plumas.png"
+    },
+    {
+      "word": "El espejo",
+      "image": "image/Dormitorio_habitación/El_espejo.png"
+    },
+    {
+      "word": "El pijama",
+      "image": "image/Dormitorio_habitación/El_pijama.png"
+    },
+    {
+      "word": "La almohada",
+      "image": "image/Dormitorio_habitación/La_almohada.png"
+    },
+    {
+      "word": "La cama",
+      "image": "image/Dormitorio_habitación/La_cama.png"
+    },
+    {
+      "word": "La colcha",
+      "image": "image/Dormitorio_habitación/La_colcha.png"
+    },
+    {
+      "word": "La cómoda",
+      "image": "image/Dormitorio_habitación/La_cómoda.png"
+    },
+    {
+      "word": "La estantería",
+      "image": "image/Dormitorio_habitación/La_estantería.png"
+    },
+    {
+      "word": "La lámpara",
+      "image": "image/Dormitorio_habitación/La_lámpara.png"
+    },
+    {
+      "word": "La manta",
+      "image": "image/Dormitorio_habitación/La_manta.png"
+    },
+    {
+      "word": "La mesa de noche",
+      "image": "image/Dormitorio_habitación/La_mesa_de_noche.png"
+    },
+    {
+      "word": "Las pantuflas",
+      "image": "image/Dormitorio_habitación/Las_pantuflas.png"
+    },
+    {
+      "word": "Las sábanas",
+      "image": "image/Dormitorio_habitación/Las_sábanas.png"
     }
   ],
   "Días_de_la_semana": [
@@ -1561,6 +1693,146 @@
     {
       "word": "La pirámide",
       "image": "image/Las_formas/La_pirámide.png"
+    }
+  ],
+  "Medidas": [
+    {
+      "word": "Altura",
+      "image": "image/Medidas/Altura.png"
+    },
+    {
+      "word": "Anchura",
+      "image": "image/Medidas/Anchura.png"
+    },
+    {
+      "word": "Centímetro",
+      "image": "image/Medidas/Centímetro.png"
+    },
+    {
+      "word": "Cucharada",
+      "image": "image/Medidas/Cucharada.png"
+    },
+    {
+      "word": "Cucharadita",
+      "image": "image/Medidas/Cucharadita.png"
+    },
+    {
+      "word": "Dividir",
+      "image": "image/Medidas/Dividir.png"
+    },
+    {
+      "word": "Dos tercios",
+      "image": "image/Medidas/Dos_tercios.png"
+    },
+    {
+      "word": "Kilómetro",
+      "image": "image/Medidas/Kilómetro.png"
+    },
+    {
+      "word": "Litro",
+      "image": "image/Medidas/Litro.png"
+    },
+    {
+      "word": "Longitud",
+      "image": "image/Medidas/Longitud.png"
+    },
+    {
+      "word": "Menos",
+      "image": "image/Medidas/Menos.png"
+    },
+    {
+      "word": "Metro",
+      "image": "image/Medidas/Metro.png"
+    },
+    {
+      "word": "Milímetro",
+      "image": "image/Medidas/Milímetro.png"
+    },
+    {
+      "word": "Multiplicar",
+      "image": "image/Medidas/Multiplicar.png"
+    },
+    {
+      "word": "Más",
+      "image": "image/Medidas/Más.png"
+    },
+    {
+      "word": "Regla",
+      "image": "image/Medidas/Regla.png"
+    },
+    {
+      "word": "Taza",
+      "image": "image/Medidas/Taza.png"
+    },
+    {
+      "word": "Tres cuartos",
+      "image": "image/Medidas/Tres_cuartos.png"
+    },
+    {
+      "word": "Un cuarto",
+      "image": "image/Medidas/Un_cuarto.png"
+    },
+    {
+      "word": "Un medio",
+      "image": "image/Medidas/Un_medio.png"
+    }
+  ],
+  "Muebles": [
+    {
+      "word": "El armario",
+      "image": "image/Muebles/El_armario.png"
+    },
+    {
+      "word": "El cuadro",
+      "image": "image/Muebles/El_cuadro.png"
+    },
+    {
+      "word": "El escritorio",
+      "image": "image/Muebles/El_escritorio.png"
+    },
+    {
+      "word": "El librero",
+      "image": "image/Muebles/El_librero.png"
+    },
+    {
+      "word": "El sillón",
+      "image": "image/Muebles/El_sillón.png"
+    },
+    {
+      "word": "El sofá",
+      "image": "image/Muebles/El_sofá.png"
+    },
+    {
+      "word": "La cama",
+      "image": "image/Muebles/La_cama.png"
+    },
+    {
+      "word": "La cómoda",
+      "image": "image/Muebles/La_cómoda.png"
+    },
+    {
+      "word": "La estantería",
+      "image": "image/Muebles/La_estantería.png"
+    },
+    {
+      "word": "La lámpara",
+      "image": "image/Muebles/La_lámpara.png"
+    },
+    {
+      "word": "La mesa",
+      "image": "image/Muebles/La_mesa.png"
+    },
+    {
+      "word": "La mesa de centro",
+      "image": "image/Muebles/La_mesa_de_centro.png"
+    },
+    {
+      "word": "La mesita de noche",
+      "image": "image/Muebles/La_mesita_de_noche.png"
+    },
+    {
+      "word": "La silla",
+      "image": "image/Muebles/La_silla.png"
     }
   ],
   "Noche_de_brujas": [
@@ -2607,6 +2879,52 @@
     {
       "word": "Los rayos del sol",
       "image": "image/Verano/Los_rayos_del_sol.png"
+    }
+  ],
+  "Verbos": [
+    {
+      "word": "Beber",
+      "image": "image/Verbos/Beber.png"
+    },
+    {
+      "word": "Comer",
+      "image": "image/Verbos/Comer.png"
+    },
+    {
+      "word": "Escuchar",
+      "image": "image/Verbos/Escuchar.png"
+    },
+    {
+      "word": "Estar",
+      "image": "image/Verbos/Estar.png"
+    },
+    {
+      "word": "Haber",
+      "image": "image/Verbos/Haber.png"
+    },
+    {
+      "word": "Hablar",
+      "image": "image/Verbos/Hablar.png"
+    },
+    {
+      "word": "Ir",
+      "image": "image/Verbos/Ir.png"
+    },
+    {
+      "word": "Salir",
+      "image": "image/Verbos/Salir.png"
+    },
+    {
+      "word": "Ser",
+      "image": "image/Verbos/Ser.png"
+    },
+    {
+      "word": "Tener",
+      "image": "image/Verbos/Tener.png"
+    },
+    {
+      "word": "Venir",
+      "image": "image/Verbos/Venir.png"
     }
   ],
   "Viajar_en_tren": [
