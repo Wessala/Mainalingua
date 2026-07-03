@@ -2441,56 +2441,36 @@
   ],
   "Utensilios_de_jardín": [
     {
-      "word": "El cucharón",
-      "image": "image/Utensilios_de_jardín/El_cucharón.png"
+      "word": "Cubo",
+      "image": "image/Utensilios_de_jardín/Cubo.png"
     },
     {
-      "word": "El cuchillo",
-      "image": "image/Utensilios_de_jardín/El_cuchillo.png"
+      "word": "Guantes de jardinería",
+      "image": "image/Utensilios_de_jardín/Guantes_de_jardinería.png"
     },
     {
-      "word": "El cuchillo del cocinero",
-      "image": "image/Utensilios_de_jardín/El_cuchillo_del_cocinero.png"
+      "word": "Las flores",
+      "image": "image/Utensilios_de_jardín/Las_flores.png"
     },
     {
-      "word": "El plato",
-      "image": "image/Utensilios_de_jardín/El_plato.png"
+      "word": "Las macetas",
+      "image": "image/Utensilios_de_jardín/Las_macetas.png"
     },
     {
-      "word": "El tazón",
-      "image": "image/Utensilios_de_jardín/El_tazón.png"
+      "word": "Rastrillo de mano",
+      "image": "image/Utensilios_de_jardín/Rastrillo_de_mano.png"
     },
     {
-      "word": "El tenedor",
-      "image": "image/Utensilios_de_jardín/El_tenedor.png"
+      "word": "Regadera",
+      "image": "image/Utensilios_de_jardín/Regadera.png"
     },
     {
-      "word": "El vaso",
-      "image": "image/Utensilios_de_jardín/El_vaso.png"
+      "word": "Tijeras cortasetos",
+      "image": "image/Utensilios_de_jardín/Tijeras_cortasetos.png"
     },
     {
-      "word": "La cuchara",
-      "image": "image/Utensilios_de_jardín/La_cuchara.png"
-    },
-    {
-      "word": "La espátula",
-      "image": "image/Utensilios_de_jardín/La_espátula.png"
-    },
-    {
-      "word": "La olla",
-      "image": "image/Utensilios_de_jardín/La_olla.png"
-    },
-    {
-      "word": "La sartén",
-      "image": "image/Utensilios_de_jardín/La_sartén.png"
-    },
-    {
-      "word": "La tabla de cortar",
-      "image": "image/Utensilios_de_jardín/La_tabla_de_cortar.png"
-    },
-    {
-      "word": "La taza",
-      "image": "image/Utensilios_de_jardín/La_taza.png"
+      "word": "Tijeras de poda",
+      "image": "image/Utensilios_de_jardín/Tijeras_de_poda.png"
     }
   ],
   "Vegetales_verduras": [
