@@ -2225,6 +2225,48 @@
       "image": "image/Sentimientos/Tímida.png"
     }
   ],
+  "Sustantivos_contables": [
+    {
+      "word": "La camisa",
+      "image": "image/Sustantivos_contables/La_camisa.png"
+    },
+    {
+      "word": "Las bicicletas",
+      "image": "image/Sustantivos_contables/Las_bicicletas.png"
+    },
+    {
+      "word": "Las flores",
+      "image": "image/Sustantivos_contables/Las_flores.png"
+    },
+    {
+      "word": "Las galletas",
+      "image": "image/Sustantivos_contables/Las_galletas.png"
+    },
+    {
+      "word": "Las gallinas",
+      "image": "image/Sustantivos_contables/Las_gallinas.png"
+    },
+    {
+      "word": "Las manzanas",
+      "image": "image/Sustantivos_contables/Las_manzanas.png"
+    },
+    {
+      "word": "Los amigos",
+      "image": "image/Sustantivos_contables/Los_amigos.png"
+    },
+    {
+      "word": "Los gatos",
+      "image": "image/Sustantivos_contables/Los_gatos.png"
+    },
+    {
+      "word": "Los leones",
+      "image": "image/Sustantivos_contables/Los_leones.png"
+    },
+    {
+      "word": "Los libros",
+      "image": "image/Sustantivos_contables/Los_libros.png"
+    }
+  ],
   "Transporte": [
     {
       "word": "Caminar",
@@ -2417,6 +2459,60 @@
     {
       "word": "Los espárragos",
       "image": "image/Vegetales_verduras/Los_espárragos.png"
+    }
+  ],
+  "Verano": [
+    {
+      "word": "Acampar",
+      "image": "image/Verano/Acampar.png"
+    },
+    {
+      "word": "Calor",
+      "image": "image/Verano/Calor.png"
+    },
+    {
+      "word": "El castillo de arena",
+      "image": "image/Verano/El_castillo_de_arena.png"
+    },
+    {
+      "word": "El helado",
+      "image": "image/Verano/El_helado.png"
+    },
+    {
+      "word": "El picnic",
+      "image": "image/Verano/El_picnic.png"
+    },
+    {
+      "word": "El protector solar",
+      "image": "image/Verano/El_protector_solar.png"
+    },
+    {
+      "word": "La fogata",
+      "image": "image/Verano/La_fogata.png"
+    },
+    {
+      "word": "La jardinería",
+      "image": "image/Verano/La_jardinería.png"
+    },
+    {
+      "word": "La parrillada",
+      "image": "image/Verano/La_parrillada.png"
+    },
+    {
+      "word": "La playa",
+      "image": "image/Verano/La_playa.png"
+    },
+    {
+      "word": "Las gafas de sol",
+      "image": "image/Verano/Las_gafas_de_sol.png"
+    },
+    {
+      "word": "Las paletas",
+      "image": "image/Verano/Las_paletas.png"
+    },
+    {
+      "word": "Los rayos del sol",
+      "image": "image/Verano/Los_rayos_del_sol.png"
     }
   ]
 }
