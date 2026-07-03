@@ -2628,5 +2628,35 @@
       "word": "Los rayos del sol",
       "image": "image/Verano/Los_rayos_del_sol.png"
     }
+  ],
+  "Viajar_en_tren": [
+    {
+      "word": "El andén",
+      "image": "image/Viajar_en_tren/El_andén.png"
+    },
+    {
+      "word": "El billete de tren",
+      "image": "image/Viajar_en_tren/El_billete_de_tren.png"
+    },
+    {
+      "word": "La máquina de boletos",
+      "image": "image/Viajar_en_tren/La_máquina_de_boletos.png"
+    },
+    {
+      "word": "La taquilla",
+      "image": "image/Viajar_en_tren/La_taquilla.png"
+    },
+    {
+      "word": "Los pasajeros",
+      "image": "image/Viajar_en_tren/Los_pasajeros.png"
+    },
+    {
+      "word": "Sala de espera",
+      "image": "image/Viajar_en_tren/Sala_de_espera.png"
+    },
+    {
+      "word": "Vagón",
+      "image": "image/Viajar_en_tren/Vagón.png"
+    }
   ]
 }
