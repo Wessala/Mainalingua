@@ -2091,6 +2091,56 @@
       "image": "image/Profesiones/La_música.png"
     }
   ],
+  "Sabores": [
+    {
+      "word": "Agridulce",
+      "image": "image/Sabores/Agridulce.png"
+    },
+    {
+      "word": "Agrio",
+      "image": "image/Sabores/Agrio.png"
+    },
+    {
+      "word": "Ahumado",
+      "image": "image/Sabores/Ahumado.png"
+    },
+    {
+      "word": "Amargo",
+      "image": "image/Sabores/Amargo.png"
+    },
+    {
+      "word": "Dulce",
+      "image": "image/Sabores/Dulce.png"
+    },
+    {
+      "word": "Fresco",
+      "image": "image/Sabores/Fresco.png"
+    },
+    {
+      "word": "Insípido",
+      "image": "image/Sabores/Insípido.png"
+    },
+    {
+      "word": "Picante",
+      "image": "image/Sabores/Picante.png"
+    },
+    {
+      "word": "Quemado",
+      "image": "image/Sabores/Quemado.png"
+    },
+    {
+      "word": "Salado",
+      "image": "image/Sabores/Salado.png"
+    },
+    {
+      "word": "Sin sabor",
+      "image": "image/Sabores/Sin_sabor.png"
+    },
+    {
+      "word": "Ácido",
+      "image": "image/Sabores/Ácido.png"
+    }
+  ],
   "Sentimientos": [
     {
       "word": "Aburrido",
