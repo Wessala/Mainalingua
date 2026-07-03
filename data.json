@@ -1411,6 +1411,88 @@
       "image": "image/Invierno/Los_patines.png"
     }
   ],
+  "Las_formas": [
+    {
+      "word": "El cilindro",
+      "image": "image/Las_formas/El_cilindro.png"
+    },
+    {
+      "word": "El cono",
+      "image": "image/Las_formas/El_cono.png"
+    },
+    {
+      "word": "El corazón",
+      "image": "image/Las_formas/El_corazón.png"
+    },
+    {
+      "word": "El cuadrado",
+      "image": "image/Las_formas/El_cuadrado.png"
+    },
+    {
+      "word": "El cubo",
+      "image": "image/Las_formas/El_cubo.png"
+    },
+    {
+      "word": "El círculo",
+      "image": "image/Las_formas/El_círculo.png"
+    },
+    {
+      "word": "El hexágono",
+      "image": "image/Las_formas/El_hexágono.png"
+    },
+    {
+      "word": "El lado",
+      "image": "image/Las_formas/El_lado.png"
+    },
+    {
+      "word": "El pentágono",
+      "image": "image/Las_formas/El_pentágono.png"
+    },
+    {
+      "word": "El rectángulo",
+      "image": "image/Las_formas/El_rectángulo.png"
+    },
+    {
+      "word": "El rombo",
+      "image": "image/Las_formas/El_rombo.png"
+    },
+    {
+      "word": "El triángulo",
+      "image": "image/Las_formas/El_triángulo.png"
+    },
+    {
+      "word": "El ángulo",
+      "image": "image/Las_formas/El_ángulo.png"
+    },
+    {
+      "word": "El óvalo",
+      "image": "image/Las_formas/El_óvalo.png"
+    },
+    {
+      "word": "La cruz",
+      "image": "image/Las_formas/La_cruz.png"
+    },
+    {
+      "word": "La esfera",
+      "image": "image/Las_formas/La_esfera.png"
+    },
+    {
+      "word": "La estrella",
+      "image": "image/Las_formas/La_estrella.png"
+    },
+    {
+      "word": "La flecha",
+      "image": "image/Las_formas/La_flecha.png"
+    },
+    {
+      "word": "La media luna",
+      "image": "image/Las_formas/La_media_luna.png"
+    },
+    {
+      "word": "La pirámide",
+      "image": "image/Las_formas/La_pirámide.png"
+    }
+  ],
   "Noche_de_brujas": [
     {
       "word": "El ataúd",
@@ -1475,6 +1557,144 @@
     {
       "word": "Los dulces",
       "image": "image/Noche_de_brujas/Los_dulces.png"
+    }
+  ],
+  "Números": [
+    {
+      "word": "Catorce",
+      "image": "image/Números/Catorce.png"
+    },
+    {
+      "word": "Cero",
+      "image": "image/Números/Cero.png"
+    },
+    {
+      "word": "Cien",
+      "image": "image/Números/Cien.png"
+    },
+    {
+      "word": "Cien mil",
+      "image": "image/Números/Cien_mil.png"
+    },
+    {
+      "word": "Cinco",
+      "image": "image/Números/Cinco.png"
+    },
+    {
+      "word": "Cincuenta",
+      "image": "image/Números/Cincuenta.png"
+    },
+    {
+      "word": "Cuarenta",
+      "image": "image/Números/Cuarenta.png"
+    },
+    {
+      "word": "Cuatro",
+      "image": "image/Números/Cuatro.png"
+    },
+    {
+      "word": "Diecinueve",
+      "image": "image/Números/Diecinueve.png"
+    },
+    {
+      "word": "Dieciocho",
+      "image": "image/Números/Dieciocho.png"
+    },
+    {
+      "word": "Diecisiete",
+      "image": "image/Números/Diecisiete.png"
+    },
+    {
+      "word": "Dieciséis",
+      "image": "image/Números/Dieciséis.png"
+    },
+    {
+      "word": "Diez",
+      "image": "image/Números/Diez.png"
+    },
+    {
+      "word": "Diez mil",
+      "image": "image/Números/Diez_mil.png"
+    },
+    {
+      "word": "Doce",
+      "image": "image/Números/Doce.png"
+    },
+    {
+      "word": "Dos",
+      "image": "image/Números/Dos.png"
+    },
+    {
+      "word": "Mil",
+      "image": "image/Números/Mil.png"
+    },
+    {
+      "word": "Noventa",
+      "image": "image/Números/Noventa.png"
+    },
+    {
+      "word": "Nueve",
+      "image": "image/Números/Nueve.png"
+    },
+    {
+      "word": "Ochenta",
+      "image": "image/Números/Ochenta.png"
+    },
+    {
+      "word": "Ocho",
+      "image": "image/Números/Ocho.png"
+    },
+    {
+      "word": "Once",
+      "image": "image/Números/Once.png"
+    },
+    {
+      "word": "Quince",
+      "image": "image/Números/Quince.png"
+    },
+    {
+      "word": "Seis",
+      "image": "image/Números/Seis.png"
+    },
+    {
+      "word": "Sesenta",
+      "image": "image/Números/Sesenta.png"
+    },
+    {
+      "word": "Setenta",
+      "image": "image/Números/Setenta.png"
+    },
+    {
+      "word": "Siete",
+      "image": "image/Números/Siete.png"
+    },
+    {
+      "word": "Trece",
+      "image": "image/Números/Trece.png"
+    },
+    {
+      "word": "Treinta",
+      "image": "image/Números/Treinta.png"
+    },
+    {
+      "word": "Tres",
+      "image": "image/Números/Tres.png"
+    },
+    {
+      "word": "Un billón",
+      "image": "image/Números/Un_billón.png"
+    },
+    {
+      "word": "Un millón",
+      "image": "image/Números/Un_millón.png"
+    },
+    {
+      "word": "Uno",
+      "image": "image/Números/Uno.png"
+    },
+    {
+      "word": "Veinte",
+      "image": "image/Números/Veinte.png"
     }
   ],
   "Oficios": [
