@@ -45,6 +45,116 @@
       "image": "image/Adjetivos/Tranquilo.png"
     }
   ],
+  "Alfabeto": [
+    {
+      "word": "A - a",
+      "image": "image/Alfabeto/A_-_a.png"
+    },
+    {
+      "word": "B - be",
+      "image": "image/Alfabeto/B_-_be.png"
+    },
+    {
+      "word": "C - ce",
+      "image": "image/Alfabeto/C_-_ce.png"
+    },
+    {
+      "word": "D - de",
+      "image": "image/Alfabeto/D_-_de.png"
+    },
+    {
+      "word": "E - e",
+      "image": "image/Alfabeto/E_-_e.png"
+    },
+    {
+      "word": "F - efe",
+      "image": "image/Alfabeto/F_-_efe.png"
+    },
+    {
+      "word": "G - ge",
+      "image": "image/Alfabeto/G_-_ge.png"
+    },
+    {
+      "word": "H - hache",
+      "image": "image/Alfabeto/H_-_hache.png"
+    },
+    {
+      "word": "I - i",
+      "image": "image/Alfabeto/I_-_i.png"
+    },
+    {
+      "word": "J - jota",
+      "image": "image/Alfabeto/J_-_jota.png"
+    },
+    {
+      "word": "K - ka",
+      "image": "image/Alfabeto/K_-_ka.png"
+    },
+    {
+      "word": "L - ele",
+      "image": "image/Alfabeto/L_-_ele.png"
+    },
+    {
+      "word": "M - eme",
+      "image": "image/Alfabeto/M_-_eme.png"
+    },
+    {
+      "word": "N - ene",
+      "image": "image/Alfabeto/N_-_ene.png"
+    },
+    {
+      "word": "O - o",
+      "image": "image/Alfabeto/O_-_o.png"
+    },
+    {
+      "word": "P - pe",
+      "image": "image/Alfabeto/P_-_pe.png"
+    },
+    {
+      "word": "Q - cu",
+      "image": "image/Alfabeto/Q_-_cu.png"
+    },
+    {
+      "word": "R - erre",
+      "image": "image/Alfabeto/R_-_erre.png"
+    },
+    {
+      "word": "S - ese",
+      "image": "image/Alfabeto/S_-_ese.png"
+    },
+    {
+      "word": "T - te",
+      "image": "image/Alfabeto/T_-_te.png"
+    },
+    {
+      "word": "U - u",
+      "image": "image/Alfabeto/U_-_u.png"
+    },
+    {
+      "word": "V - uve",
+      "image": "image/Alfabeto/V_-_uve.png"
+    },
+    {
+      "word": "W - uve doble",
+      "image": "image/Alfabeto/W_-_uve_doble.png"
+    },
+    {
+      "word": "X - equis",
+      "image": "image/Alfabeto/X_-_equis.png"
+    },
+    {
+      "word": "Y - ye",
+      "image": "image/Alfabeto/Y_-_ye.png"
+    },
+    {
+      "word": "Z - zeta",
+      "image": "image/Alfabeto/Z_-_zeta.png"
+    },
+    {
+      "word": "Ñ - eñe",
+      "image": "image/Alfabeto/Ñ_-_eñe.png"
+    }
+  ],
   "Amor": [
     {
       "word": "Cupido",
