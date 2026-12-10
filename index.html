@@ -358,14 +358,14 @@ function goBack() {
 async function loadTheme() {
   CURRENT_THEME = getThemeFromURL();
   try {
-    const response = await fetch('https://wessala.github.io/Mainalingua/data.json');
+    const response = await fetch('data.json');
     if (!response.ok) throw new Error('Impossible de charger data.json');
     const allData = await response.json();
     if (!allData[CURRENT_THEME]) {
       showError(`Le thème "${CURRENT_THEME}" n'existe pas encore dans data.json.`);
       return;
     }
-    VOCAB = allData[CURRENT_THEME];
+    VOCAB = allData[CURRENT_THEME].map(i => ({...i, hint: i.word, word: i.word.split(' - ')[0]}));
     // Mettre à jour le titre
     document.getElementById('themeTitle').textContent = CURRENT_THEME.replace(/_/g, ' ');
     document.getElementById('navLogo').textContent = CURRENT_THEME.replace(/_/g, ' ');
@@ -407,7 +407,7 @@ function initVocab(){
   const grid=document.getElementById('vocabGrid');grid.innerHTML='';
   VOCAB.forEach(item=>{
     const card=document.createElement('div');card.className='vocab-card';
-    card.innerHTML=`<img src="${item.image}" alt="${item.word}"><div class="vocab-label">${item.word}</div>`;
+    card.innerHTML=`<img src="${item.image}" alt="${item.hint || item.word}"><div class="vocab-label">${item.hint || item.word}</div>`;
     grid.appendChild(card);
   });
 }
